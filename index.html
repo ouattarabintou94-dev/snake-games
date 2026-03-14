@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Snake Game</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+<div class="game-wrapper">
+
+    <!-- LOGO DU JEU -->
+
+    <div class="game-header">
+
+        <h1>Snake Game</h1>
+
+    </div>
+
+
+    <!-- SCORE -->
+
+    <div class="score-board">
+        Score : <span id="score">0</span>
+    </div>
+
+
+    <!-- CADRE DU JEU -->
+
+    <div class="game-frame">
+
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+    </div>
+
+
+    <!-- BOUTON RESTART -->
+
+    <div class="controls">
+
+        <button id="restartBtn">
+            Recommencer
+        </button>
+
+    </div>
+
+
+    <!-- INSTRUCTIONS -->
+
+    <div class="instructions">
+
+        <h3>Comment jouer</h3>
+
+        <p>Utilisez les touches du clavier :</p>
+
+        <div class="keys">
+
+            <div class="key">⬆ Haut</div>
+            <div class="key">⬇ Bas</div>
+            <div class="key">⬅ Gauche</div>
+            <div class="key">➡ Droite</div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="index.js"></script>
+
+</body>
+
+</html>
